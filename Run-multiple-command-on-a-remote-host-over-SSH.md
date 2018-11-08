@@ -1,0 +1,19 @@
+```
+$ ssh USER@HOST 'COMMAND1; COMMAND2; COMMAND3'
+
+– or –
+
+
+
+$ ssh USER@HOST 'COMMAND1 | COMMAND2 | COMMAND3'
+
+– or –
+
+
+
+$ ssh USER@HOST << EOF
+   COMMAND1
+   COMMAND2
+   COMMAND3
+EOF
+```
