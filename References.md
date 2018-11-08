@@ -2,3 +2,4 @@
 
 1. https://ryanstutorials.net/bash-scripting-tutorial/bash-loops.php#control
 1. https://devhints.io/bash
+1. https://www.shellhacks.com/check-website-response-time-linux-command-line/
