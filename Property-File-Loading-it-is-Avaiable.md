@@ -1,7 +1,10 @@
+```
 # app.properties
 db.uat.user=saple user
 db.uat.passwd=secret
+```
 
+```
 #!/bin/bash
 file="./app.properties"
 
@@ -14,3 +17,4 @@ then
 else
     echo "$file not found."
 fi
+```
