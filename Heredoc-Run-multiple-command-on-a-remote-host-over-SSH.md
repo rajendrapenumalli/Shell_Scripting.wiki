@@ -30,6 +30,21 @@ ssh some.remote.host << EOF
  echo "BAR=\$BAR"
 EOF
 ```
-
-
-
+### To run multiline/multiple command/s and assigning output to a variable
+```
+output=$( bash <<EOF
+      #multiline/multiple command/s
+ EOF
+)
+```
+Sample:
+```
+#!/bin/bash
+   output="$( bash <<EOF
+   echo first
+   echo second
+   echo third
+EOF
+)"
+echo "$output"
+```
