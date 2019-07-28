@@ -14,7 +14,25 @@ if [ $# -ne n ] ; then
 fi
 ```
 
-### 2. Counting Positional Parameters
+### 2. Mapping Positional Parameters
+
+***
+
+**Example Script with 4 Positional Parameters: 
+                   $ sample.sh  PARAM-1 PARAM-2 PARAM-3 PARAM-4**
+
+***
+```
+
+#!/bin/bash
+
+#set variables
+DESCRIPTIVE_NAME_FOR_PARAM-1=$1
+DESCRIPTIVE_NAME_FOR_PARAM-2=$1
+DESCRIPTIVE_NAME_FOR_PARAM-3=$1
+DESCRIPTIVE_NAME_FOR_PARAM-4=$1
+
+```
 
 
 ### 3. Loading Properties from External File
