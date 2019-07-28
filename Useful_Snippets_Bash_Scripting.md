@@ -45,4 +45,20 @@ file="/<PATH>/test.properties"
 
 ##### UserCase-2: Loading a specific Property into Shell 
 
+```
+#!/bin/sh
+
+PROPERTY_FILE=test.properties
+
+function getProperty {
+   PROP_KEY=$1
+   PROP_VALUE=`cat $PROPERTY_FILE | grep "$PROP_KEY" | cut -d'=' -f2`
+   echo $PROP_VALUE
+}
+
+echo "# Reading a specific property env.host from $PROPERTY_FILE"
+REPOSITORY_URL=$(getProperty "env.host")
+
+````
+
 ### 4. Loading Reusable Function Lib from External File
