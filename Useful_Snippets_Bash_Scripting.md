@@ -36,6 +36,13 @@ DESCRIPTIVE_NAME_FOR_PARAM-4=$1
 
 
 ### 3. Loading Properties from External File
+##### UserCase-1: LOad All Properties into Shell 
+```
+#!/bin/bash
+file="/<PATH>/test.properties"
 
+```
+
+##### UserCase-2: Loading a specific Property into Shell 
 
 ### 4. Loading Reusable Function Lib from External File
