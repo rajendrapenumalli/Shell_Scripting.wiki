@@ -6,5 +6,7 @@
 1. https://devhints.io/bash
 1. https://www.shellhacks.com/check-website-response-time-linux-command-line/
 1. https://www.shellhacks.com/find-top-processes-memory-usage-linux/
+1. https://danielmiessler.com/blog/collection-of-less-commonly-used-unix-commands/
+
 
 
