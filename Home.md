@@ -8,3 +8,4 @@ Writing to /dev/null does nothing: data written to this device simply "disappear
 
 ### References:
 * https://devhints.io/bash
+* https://gist.github.com/rajendrapenumalli/7c001b40c8e14e493b80ae8385505da4
