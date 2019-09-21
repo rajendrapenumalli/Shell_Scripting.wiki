@@ -4,3 +4,7 @@ The null Device
 
 /dev/null looks empty when you read from it.
 Writing to /dev/null does nothing: data written to this device simply "disappear."
+
+
+### References:
+* https://devhints.io/bash
