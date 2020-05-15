@@ -8,4 +8,8 @@ Writing to /dev/null does nothing: data written to this device simply "disappear
 
 ### References:
 * https://devhints.io/bash
+* https://link.medium.com/wg9ewKBRt6
+##### the-bash-scripting-tutorial-parts 3
+* https://medium.com/swlh/the-bash-scripting-tutorial-part-2-e94d113cf33
+* https://medium.com/swlh/the-bash-scripting-tutorial-part-3-4cae0a3d2389
 * https://gist.github.com/rajendrapenumalli/7c001b40c8e14e493b80ae8385505da4
