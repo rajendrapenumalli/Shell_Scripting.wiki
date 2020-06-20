@@ -9,6 +9,10 @@ Writing to /dev/null does nothing: data written to this device simply "disappear
 ### References:
 * https://devhints.io/bash
 * https://link.medium.com/wg9ewKBRt6
+
+### Good Training Content
+* https://www.educative.io/courses/master-the-bash-shell
+
 ##### the-bash-scripting-tutorial-parts 3
 * https://medium.com/swlh/the-bash-scripting-tutorial-part-2-e94d113cf33
 * https://medium.com/swlh/the-bash-scripting-tutorial-part-3-4cae0a3d2389
